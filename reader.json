@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "slug": "sahitto-9-10",
+  "repo": "softwarebind/boi-reader-sahitto-9-10",
+  "title": "বাংলা সাহিত্য",
+  "subtitle": "নবম ও দশম শ্রেণি",
+  "classLevels": [
+    9,
+    10
+  ],
+  "source": "NCTB",
+  "cover": "cover.webp",
+  "pageDir": "pages",
+  "pageCount": 255,
+  "totalPages": 255,
+  "licence": "SEE LICENSE.md",
+  "version": "v1",
+  "generatedAt": "2026-12-21T18:58:19.626Z"
+}

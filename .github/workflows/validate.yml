@@ -1,0 +1,14 @@
+name: validate-reader
+on:
+  push:
+    tags: ['v*']
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/build-manifest.mjs
+      - uses: actions/upload-artifact@v4
+        with: { name: manifest, path: manifest.json }
